@@ -8,7 +8,7 @@ function Navbar() {
 
   return (
     <nav className={`nav ${theme}`}>
-      <h1 className="logo">The Mantsha</h1>
+      <h1 className="logo">The Disha</h1>
 
       <div className="links">
         <NavLink
